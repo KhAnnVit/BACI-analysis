@@ -1,0 +1,22 @@
+# PyCharm
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Source and processed data
+data/raw/
+data/reference/
+data/processed/
+
+# Database
+database/
+
+# Temporary files
+*.tmp
+~$*
